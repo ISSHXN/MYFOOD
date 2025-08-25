@@ -1,16 +1,21 @@
-const express = require('express'); // สรา้ ง้express เพื่อสร างเว็บเซิร์ฟเวอร์
-const path = require('path'); //จัดการเส นทางไฟล์และโฟลเดอร์
+const express = require('express');
+const path = require('path');
 const menuRoutes = require('./routes/menuRoutes');
-const app = express(); // สร างแอป้Express
-// ตั้งค่า EJS เป็น้template engine
+
+const app = express();
+
+// ตั้งค่า EJS เป็น template engine
 app.set('view engine', 'ejs');
-app.set('views', path.join(__dirname, 'views')); //ก าหนดโฟลเดอร์ที่เก็บ้EJS
-// ตั้งค่าให สามารถใช ไฟล์static (CSS, รูปภาพ)้ได
+app.set('views', path.join(__dirname, 'views'));
+
+// ตั้งค่าให้สามารถใช้ไฟล์ static (CSS, รูปภาพ) ได้
 app.use(express.static(path.join(__dirname, 'public')));
-// ใช ้routes เพื่อจัดการเส นทาง้URL
+
+// ใช้ routes เพื่อจัดการเส้นทาง URL
 app.use('/', menuRoutes);
-// รัน้server
+
+// รัน server
 const PORT = 3000;
 app.listen(PORT, () => {
-console.log(`Server is running at http://localhost:${PORT}`);
+    console.log(`Server is running at http://localhost:${PORT}`);
 });

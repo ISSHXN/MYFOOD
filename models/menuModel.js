@@ -10,7 +10,7 @@ ingredients: 'มะละกอดิบ มะเขือเทศ ถั่�
 cookingTime: 10,
 difficulty: 'ง่าย',
 region: 'อีสาน',
-image: '/images/som-tam.jpg'
+image: '/image/som-tam.jpg'
 },
 {
 id: 2,
@@ -22,7 +22,7 @@ ingredients: 'กุ้งแม่น้ำ ตะไคร้ ใบมะก�
 cookingTime: 20,
 difficulty: 'ปานกลาง',
 region: 'กลาง',
-image: '/images/tom-yum.jpg'
+image: '/image/tom-yum.jpg'
 },
 {
 id: 3,
@@ -34,7 +34,7 @@ ingredients: 'เส้นหมี่ กุ้ง ไข่ หน่อไผ
 cookingTime: 15,
 difficulty: 'ง่าย',
 region: 'กลาง',
-image: '/images/pad-thai.jpg'
+image: '/image/pad-thai.jpg'
 }
 ];
 module.exports = menu;
